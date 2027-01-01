@@ -93,6 +93,13 @@ if [[ $OVERWRITE_TESTING_ENVIRONMENT == 1 ]]; then
   cp "$ENV_FILE" "$SDK_TESTING_HARNESS"/.env
 fi
 
+# up.sh sources the harness's .env over our environment, so the node's version
+# has to be written there: the last assignment wins.
+if [[ -n "${ALGOD_BRANCH:-}" ]]; then
+  printf '\n# Set by %s, from %s:\nALGOD_BRANCH="%s"\n' "$THIS" "$ENV_FILE" "$ALGOD_BRANCH" >> "$SDK_TESTING_HARNESS"/.env
+  echo "$THIS: algod pinned to $ALGOD_BRANCH"
+fi
+
 
 echo "$THIS: REMOVE_LOCAL_FEATURES=$REMOVE_LOCAL_FEATURES"
 ## Copy feature files into the project resources
