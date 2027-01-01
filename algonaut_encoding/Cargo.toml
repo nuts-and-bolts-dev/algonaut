@@ -5,7 +5,7 @@ edition = "2024"
 keywords = ["Algorand", "sdk"]
 license = "MIT OR Apache-2.0"
 name = "algonaut_encoding"
-repository = "https://github.com/manuelmauro/algonaut"
+repository = "https://github.com/nuts-and-bolts-dev/algonaut"
 version = "0.9.0"
 
 [dependencies]

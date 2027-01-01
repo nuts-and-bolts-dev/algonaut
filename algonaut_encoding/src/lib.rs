@@ -412,7 +412,7 @@ pub const ZERO_ADDRESS: &str = "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 /// address fields that were not set. This deserializer converts such values to
 /// `None`, which better represents their semantic meaning.
 ///
-/// See: <https://github.com/manuelmauro/algonaut/issues/142>
+/// See: <https://github.com/nuts-and-bolts-dev/algonaut/issues/142>
 pub fn deserialize_opt_addr_string<'de, D>(deserializer: D) -> Result<Option<String>, D::Error>
 where
     D: Deserializer<'de>,

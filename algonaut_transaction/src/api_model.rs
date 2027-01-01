@@ -921,7 +921,7 @@ mod tests {
         };
 
         // TODO generic utility to test serialization. Test all api structs.
-        // https://github.com/manuelmauro/algonaut/issues/67
+        // https://github.com/nuts-and-bolts-dev/algonaut/issues/67
         let api_lsig: ApiSignedLogic = lsig.clone().into();
         let serialized = rmp_serde::to_vec_named(&api_lsig).unwrap();
         let deserialized: ApiSignedLogic = rmp_serde::from_slice(&serialized).unwrap();
@@ -943,7 +943,7 @@ mod tests {
         };
 
         // TODO generic utility to test serialization. Test all api structs.
-        // https://github.com/manuelmauro/algonaut/issues/67
+        // https://github.com/nuts-and-bolts-dev/algonaut/issues/67
         let api_lsig: ApiSignedLogic = lsig.clone().into();
         let serialized = rmp_serde::to_vec_named(&api_lsig).unwrap();
         let deserialized: ApiSignedLogic = rmp_serde::from_slice(&serialized).unwrap();

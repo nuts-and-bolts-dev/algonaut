@@ -6,7 +6,7 @@
 
 [![Crate](https://img.shields.io/crates/v/algonaut.svg)](https://crates.io/crates/algonaut)
 [![Docs](https://docs.rs/algonaut/badge.svg)](https://docs.rs/algonaut)
-[![CI](https://github.com/manuelmauro/algonaut/actions/workflows/general.yml/badge.svg?branch=main)](https://github.com/manuelmauro/algonaut/actions/workflows/general.yml)
+[![CI](https://github.com/nuts-and-bolts-dev/algonaut/actions/workflows/general.yml/badge.svg?branch=main)](https://github.com/nuts-and-bolts-dev/algonaut/actions/workflows/general.yml)
 [![License: MIT OR Apache-2.0](https://img.shields.io/crates/l/algonaut.svg)](#license)
 
 A Rust SDK for the [Algorand](https://www.algorand.com/) blockchain. Pre-1.0 — the API is stabilising but still moves between minor versions.
@@ -142,7 +142,7 @@ gap:
    `allow-empty-signatures` (it exists to simulate unsigned slots), so it
    cannot surface the `signedtxn has no sig` rejection the scenario asserts.
    The `exec_trace_with_stack_scratch` tag: the ATC base64-decode issue tracked
-   in [#266](https://github.com/manuelmauro/algonaut/issues/266). The
+   in [#266](https://github.com/nuts-and-bolts-dev/algonaut/issues/266). The
    `exec_trace_with_state_change_and_hash` tag: needs a `create-and-optin`
    on-complete combination on the `CreateApplication` builder that we haven't
    added yet.
@@ -207,7 +207,7 @@ gap:
 | ARC-4 method / interface / contract JSON   | ✅             | ✅            |                                                                    |
 | ARC-28 events                              | ✅             | ✅            | decoded from transaction logs                                      |
 | ARC-56 app spec → typed client             | ✅             | ❌            | `contract!` generates it at compile time; `algosdk` leaves ARC-56 to `algokit-utils-ts` |
-| `ufixedNxM` and anonymous tuples in `contract!` | ⚠️        | ✅            | [#345](https://github.com/manuelmauro/algonaut/issues/345)         |
+| `ufixedNxM` and anonymous tuples in `contract!` | ⚠️        | ✅            | [#345](https://github.com/nuts-and-bolts-dev/algonaut/issues/345)         |
 
 **Tooling**
 
@@ -231,7 +231,7 @@ Stated plainly, because a matrix that only lists wins isn't a matrix:
 - **TEAL signing.** `tealSign` / `tealSignFromProgram` / `verifyTealSign` have no
   `algonaut` equivalent.
 - **`contract!` ABI coverage.** `ufixedNxM` and anonymous tuples are unsupported
-  ([#345](https://github.com/manuelmauro/algonaut/issues/345)).
+  ([#345](https://github.com/nuts-and-bolts-dev/algonaut/issues/345)).
 - **11 unit features** in the acceptance suite are not yet live: 10 need only
   step definitions, and `tealsign` additionally needs the SDK capability.
 - **No pluggable HTTP transport**, so no drop-in retry or proxy layer.

@@ -110,7 +110,7 @@ pub enum Error {
     },
     /// The composer reassembled signer output but found no signature for
     /// the slot at `index`. This is an SDK-internal invariant violation
-    /// (please open an [issue](https://github.com/manuelmauro/algonaut/issues)!).
+    /// (please open an [issue](https://github.com/nuts-and-bolts-dev/algonaut/issues)!).
     #[error("internal error: no signature produced for transaction at index {index}")]
     InternalSigningIncomplete { index: usize },
 
@@ -126,7 +126,7 @@ pub enum Error {
     /// General text-only errors. Dedicated error variants can be created, if needed.
     #[error("Msg: {0}")]
     Msg(String),
-    /// Clearly SDK caused errors (please open an [issue](https://github.com/manuelmauro/algonaut/issues)!)
+    /// Clearly SDK caused errors (please open an [issue](https://github.com/nuts-and-bolts-dev/algonaut/issues)!)
     /// TODO rename in unexpected
     #[error("Internal error: {0}")]
     Internal(String),
