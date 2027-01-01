@@ -1,6 +1,6 @@
 # Contributing to algonaut
 
-**Note:** Any interaction with the project is subject to our [Code of Conduct](https://github.com/manuelmauro/algonaut/blob/main/CODE_OF_CONDUCT.md).
+**Note:** Any interaction with the project is subject to our [Code of Conduct](https://github.com/nuts-and-bolts-dev/algonaut/blob/main/CODE_OF_CONDUCT.md).
 
 - [Contributing to algonaut](#contributing-to-algonaut)
   - [Submitting Issues](#submitting-issues)

@@ -751,7 +751,7 @@ async fn check_inner_txn_group_ids(w: &mut World, colon_separated_paths_string: 
         tx_infos_to_check.push(current);
     }
 
-    // TODO https://github.com/manuelmauro/algonaut/issues/156
+    // TODO https://github.com/nuts-and-bolts-dev/algonaut/issues/156
     // let mut group;
     // for (i, txInfo) in txInfosToCheck.into_iter().enumerate() {
     // if i == 0 {
@@ -773,7 +773,7 @@ async fn check_atomic_result_against_value(
     _expected_value: String,
 ) {
 
-    // TODO https://github.com/manuelmauro/algonaut/issues/156
+    // TODO https://github.com/nuts-and-bolts-dev/algonaut/issues/156
 }
 
 #[given(regex = r#"^an application id (\d+)$"#)]

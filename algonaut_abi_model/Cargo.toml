@@ -5,7 +5,7 @@ edition = "2024"
 keywords = ["Algorand", "sdk", "abi"]
 license = "MIT OR Apache-2.0"
 name = "algonaut_abi_model"
-repository = "https://github.com/manuelmauro/algonaut"
+repository = "https://github.com/nuts-and-bolts-dev/algonaut"
 version = "0.9.0"
 
 # The on-the-wire ARC-4 ABI/app-spec JSON shape, shared by the runtime parser

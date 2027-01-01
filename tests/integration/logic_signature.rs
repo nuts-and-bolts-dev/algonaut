@@ -55,7 +55,7 @@ async fn test_logic_sig_creation() -> Result<(), Box<dyn Error>> {
 
 #[test]
 async fn test_logic_sig_invalid_program_creation() {
-    // TODO smart contract verification https://github.com/manuelmauro/algonaut/issues/25
+    // TODO smart contract verification https://github.com/nuts-and-bolts-dev/algonaut/issues/25
     // Add an initializer to SignedLogic, return error if verification fails
 }
 
